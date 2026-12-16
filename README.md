@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Wallapop Ad API](#wallapop-ad-api) | `/v2/wallapop/ad` | 1 | Read one Wallapop ad from its URL, including price, city, and the modification time the page publishes. |
-| [Wallapop Search API](#wallapop-search-api) | `/v2/wallapop/search` | 2 | List Wallapop classifieds for a keyword or a search URL, with the title, link, and price shown on each card. |
+| [Wallapop Ad API](#wallapop-ad-api) | `/v2/wallapop/ad` | 100 | Read one Wallapop ad from its URL, including price, city, and the modification time the page publishes. |
+| [Wallapop Search API](#wallapop-search-api) | `/v2/wallapop/search` | 200 | List Wallapop classifieds for a keyword or a search URL, with the title, link, and price shown on each card. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Wallapop ad from its URL, including price, city, and the modification time the page publishes.
 
-`GET | POST https://api.piloterr.com/v2/wallapop/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/wallapop/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -182,7 +182,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Wallapop classifieds for a keyword or a search URL, with the title, link, and price shown on each card.
 
-`GET | POST https://api.piloterr.com/v2/wallapop/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/wallapop/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -344,7 +344,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/wallapop/ad` **1**, `/v2/wallapop/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/wallapop/ad` **100**, `/v2/wallapop/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Wallapop API return?
 
